@@ -2,23 +2,20 @@
   "expo": {
     "name": "Haca",
     "slug": "haca",
-    "version": "0.4.3",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "updates": {
-      "fallbackToCacheTimeout": 0
-    },
-    "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": true,
+      "requireFullScreen": true,
       "bundleIdentifier": "com.happyteam.haca",
-      "buildNumber": "4"
+      "buildNumber": "10",
+      "appleTeamId": "62H5L8QDTS",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "vi"
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -26,11 +23,22 @@
         "backgroundColor": "#FFFFFF"
       },
       "package": "com.happyteam.haca",
-      "versionCode": 3
+      "versionCode": 10
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/logo-app.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ],
     "extra": {
       "eas": {
         "projectId": "32bc4577-6f1e-46b6-9c01-e5fbc4b4ebf5"

@@ -1,12 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    "./App.{js,jsx,ts,tsx}",
-    "./screens/**/*.{js,ts,jsx,tsx}",
-    "./components/**/*.{js,ts,jsx,tsx}",
-  ],
-  theme: {
-    extend: {},
-  },
+  content: ["./App.js", "./src/**/*.{js,jsx}"],
+  presets: [require("nativewind/preset")],
+  theme: { extend: { colors: { brand: "#F79122" } } },
   plugins: [],
 };
